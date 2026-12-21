@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海绵宝宝 - 海绵宝宝欢乐世界</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bubbles"></div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo-wave" style="font-size:30px">🌊</span><span class="name">海绵宝宝</span></a>
+    <button class="hamburger" aria-label="菜单">☰</button>
+    <nav class="nav-menu">
+      <a href="index.html">首页</a>
+      <a href="characters.html">角色介绍</a>
+      <a href="spongebob.html">海绵宝宝</a>
+      <a href="gallery.html">图片库</a>
+      <a href="movies.html">电影系列</a>
+    </nav>
+    <form class="search-box" onsubmit="return false">
+      <input type="text" placeholder="搜索..." aria-label="搜索">
+      <button data-toast="搜索功能演示">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main style="position:relative;z-index:1">
+<div class="container">
+  <div class="banner banner-meal reveal" style="background-image:url('assets/hd_sponge_meal.jpg')"></div>
+  <div class="section-title reveal"><h2>海绵宝宝</h2><span class="en">SpongeBob SquarePants</span></div>
+
+  <div class="profile">
+    <div class="profile-pic reveal"><img src="assets/sponge.jpg" alt="海绵宝宝"></div>
+    <div class="profile-text reveal d1">
+      <h3>角色简介</h3>
+      <p>海绵宝宝是一个乐观开朗的黄色海绵，住在蟹老板餐厅担任厨师。他性格活泼，充满活力，总是带着灿烂的笑容。虽然有时候会犯一些小错误，但他的热情总能感染身边的每一个人。</p>
+
+      <h4>性格特点</h4>
+      <ul>
+        <li>乐观开朗，永远保持积极向上的态度</li>
+        <li>工作认真负责，热爱烹饪</li>
+        <li>善良友好，乐于助人</li>
+        <li>有时会过于乐观，导致一些小麻烦</li>
+      </ul>
+
+      <h4>日常生活</h4>
+      <p>海绵宝宝每天都会去蟹堡王餐厅工作，制作美味的蟹黄堡。下班后，他喜欢和朋友派大星一起玩耍，或者在家里练习吹泡泡。他住在比奇堡的一个菠萝屋里面，和他的宠物蜗牛小蜗一起生活。</p>
+
+      <h4>经典语录</h4>
+      <p>"我准备好了！"（I'm ready!）—— 这是海绵宝宝最经典的口头禅，代表着他乐观向上的生活态度。</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn" data-toast="已加入收藏 ⭐">⭐ 收藏角色</button>
+        <a class="btn blue" href="gallery.html">查看图库</a>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><h4>关于我们</h4><p>一个充满欢乐的海绵宝宝主题粉丝网站，分享动画带来的快乐与感动。</p></div>
+    <div><h4>联系我们</h4><p>邮箱：hello@spongebob-fun.com</p><a href="#">意见反馈</a><a href="#">商务合作</a></div>
+    <div><h4>快速导航</h4><a href="index.html">首页</a><a href="characters.html">角色介绍</a><a href="movies.html">电影系列</a></div>
+    <div><h4>关注我们</h4><p>关注我们获取更多欢乐资讯</p><div class="footer-social"><span>📘</span><span>🐦</span><span>📷</span><span>▶️</span></div></div>
+  </div>
+  <div class="footer-bottom">© 2026 海绵宝宝欢乐世界 · 期末网页设计作业 · 用爱与 HTML/CSS/JS 制作</div>
+</footer>
+<button id="toTop" aria-label="返回顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

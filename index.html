@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>首页 - 海绵宝宝欢乐世界</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* 首页 logo 用文字波浪标代替 */
+.logo-wave{ font-size:30px; filter:drop-shadow(0 2px 3px rgba(0,0,0,.3)); }
+</style>
+</head>
+<body>
+
+<!-- 气泡背景 -->
+<div id="bubbles"></div>
+
+<!-- 顶部导航 -->
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="logo-wave">🌊</span>
+      <span class="name">海绵宝宝</span>
+    </a>
+    <button class="hamburger" aria-label="菜单">☰</button>
+    <nav class="nav-menu">
+      <a href="index.html">首页</a>
+      <a href="characters.html">角色介绍</a>
+      <a href="spongebob.html">海绵宝宝</a>
+      <a href="gallery.html">图片库</a>
+      <a href="movies.html">电影系列</a>
+    </nav>
+    <form class="search-box" onsubmit="return false">
+      <input type="text" placeholder="搜索..." aria-label="搜索">
+      <button class="btn" data-toast="搜索功能演示：试试搜索你喜欢的角色吧！">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main style="position:relative;z-index:1">
+<div class="container">
+
+  <!-- 轮播大图 -->
+  <div class="hero reveal">
+    <div class="hero-slide active" style="background-image:url('assets/hd_bikini_city.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('assets/hd_sponge_meal.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('assets/hd_group_beach.jpg')"></div>
+    <div class="hero-overlay">
+      <span class="kicker">🏖️ 欢迎来到比奇堡</span>
+      <h1>海绵宝宝<br>欢乐世界</h1>
+      <p>和海绵宝宝、派大星一起，开启海底的奇妙冒险！准备好了吗？我准备好了！</p>
+    </div>
+    <button class="hero-arrow prev" aria-label="上一张">‹</button>
+    <button class="hero-arrow next" aria-label="下一张">›</button>
+    <div class="hero-dots">
+      <button class="active" aria-label="第1张"></button>
+      <button aria-label="第2张"></button>
+      <button aria-label="第3张"></button>
+    </div>
+  </div>
+
+  <!-- 欢迎 + 最新动态 -->
+  <div class="intro-grid">
+    <div class="card reveal">
+      <h3>欢迎来到海绵宝宝的世界</h3>
+      <p>海底世界欢迎你！ spongeBob 是一部全球观众喜爱的动画系列，讲述了海绵宝宝和他的朋友们在比奇堡的欢乐故事。这里有天真烂漫的海绵宝宝、憨厚可爱的派大星、爱挑剔的章鱼哥，还有聪明的松鼠珊迪和慷慨的蟹老板。每一个角色都带着独特的笑声，为这片海底世界增添了无尽的欢乐。快来和我们一起探索吧！</p>
+      <div style="display:flex;gap:30px;margin-top:22px">
+        <div><div style="font-size:30px;font-weight:900;color:var(--pink)" data-count="6">6</div><div style="font-size:13px;color:var(--muted)">精彩页面</div></div>
+        <div><div style="font-size:30px;font-weight:900;color:var(--cyan)" data-count="25">25</div><div style="font-size:13px;color:var(--muted)">周年庆典</div></div>
+        <div><div style="font-size:30px;font-weight:900;color:var(--blue)" data-count="99" data-suffix="+">99+</div><div style="font-size:13px;color:var(--muted)">欢乐瞬间</div></div>
+      </div>
+    </div>
+    <div class="card reveal d1">
+      <h3>最新动态</h3>
+      <div class="news-item"><span class="dot"></span><div><h4>海绵宝宝新电影即将上映</h4><time>2026-12-10</time></div></div>
+      <div class="news-item"><span class="dot"></span><div><h4>25周年庆典活动火热进行中</h4><time>2026-11-28</time></div></div>
+      <div class="news-item"><span class="dot"></span><div><h4>粉丝作品征集开始啦</h4><time>2026-11-15</time></div></div>
+      <div class="news-item"><span class="dot"></span><div><h4>角色知识问答等你来挑战</h4><time>2026-11-02</time></div></div>
+    </div>
+  </div>
+
+  <!-- 精彩视频 + 角色展示 -->
+  <div class="section-title reveal"><h2>精彩视频</h2><span class="en">Wonderful Video</span></div>
+  <div class="media-grid">
+    <div class="video-card reveal">
+      <video class="hero-video" controls playsinline preload="metadata" poster="assets/video-poster.jpg">
+        <source src="assets/highlight.mp4" type="video/mp4">
+        您的浏览器不支持视频播放，请更换浏览器重试。
+      </video>
+    </div>
+    <div class="card reveal d1">
+      <h3>角色展示</h3>
+      <div class="mini-chars">
+        <a class="mini-char" href="characters.html"><img src="assets/sponge.jpg" alt="海绵宝宝"><span>海绵宝宝</span></a>
+        <a class="mini-char" href="characters.html"><img src="assets/patrick.jpg" alt="派大星"><span>派大星</span></a>
+        <a class="mini-char" href="characters.html"><img src="assets/squid.jpg" alt="章鱼哥"><span>章鱼哥</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 互动专区 -->
+  <div class="section-title reveal"><h2>互动专区</h2><span class="en">Interaction Zone</span></div>
+  <div class="interact-grid" style="margin-bottom:34px">
+    <div class="card interact-card reveal">
+      <div class="ico">🧠</div>
+      <h4>海绵宝宝知识问答</h4>
+      <p>测试你对海绵宝宝的了解程度，看看你是不是资深粉丝！</p>
+      <button class="btn" data-toast="知识问答即将开启，敬请期待！">开始答题</button>
+    </div>
+    <div class="card interact-card reveal d1">
+      <div class="ico">🎨</div>
+      <h4>粉丝作品展示</h4>
+      <p>分享你的海绵宝宝主题创作，让更多人看到你的才华！</p>
+      <button class="btn blue" data-toast="作品提交功能演示，感谢你的参与！">提交作品</button>
+    </div>
+  </div>
+
+  <!-- 最新活动 -->
+  <div class="section-title reveal"><h2>最新活动</h2><span class="en">Latest Events</span></div>
+  <div class="events-grid">
+    <div class="event-card reveal">
+      <div class="thumb c1"><img class="cover" src="assets/sponge.jpg" alt="25周年庆典"></div>
+      <div class="body">
+        <span class="tag">🎉 周年庆典</span>
+        <h4>海绵宝宝25周年庆典</h4>
+        <p>参与我们的线上庆典活动，赢取精美周边礼物，一起重温经典欢乐时光！</p>
+        <button class="btn" data-toast="报名成功！感谢参与25周年庆典 🎉">立即参与</button>
+      </div>
+    </div>
+    <div class="event-card reveal d1">
+      <div class="thumb c2"><img class="cover" src="assets/hd_group_beach.jpg" alt="粉丝见面会"></div>
+      <div class="body">
+        <span class="tag">🌟 粉丝互动</span>
+        <h4>粉丝见面会</h4>
+        <p>与海绵宝宝配音演员面对面交流，分享你与海绵宝宝的故事！</p>
+        <button class="btn blue" data-toast="预约成功！见面会名额已为你保留 🌟">预约报名</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><h4>关于我们</h4><p>一个充满欢乐的海绵宝宝主题粉丝网站，分享动画带来的快乐与感动。</p></div>
+    <div><h4>联系我们</h4><p>邮箱：hello@spongebob-fun.com</p><a href="#">意见反馈</a><a href="#">商务合作</a></div>
+    <div><h4>快速导航</h4><a href="index.html">首页</a><a href="characters.html">角色介绍</a><a href="movies.html">电影系列</a></div>
+    <div><h4>关注我们</h4><p>关注我们获取更多欢乐资讯</p><div class="footer-social"><span>📘</span><span>🐦</span><span>📷</span><span>▶️</span></div></div>
+  </div>
+  <div class="footer-bottom">© 2026 海绵宝宝欢乐世界 · 期末网页设计作业 · 用爱与 HTML/CSS/JS 制作</div>
+</footer>
+
+<button id="toTop" aria-label="返回顶部">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

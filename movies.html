@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>电影系列 - 海绵宝宝欢乐世界</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bubbles"></div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo-wave" style="font-size:30px">🌊</span><span class="name">海绵宝宝</span></a>
+    <button class="hamburger" aria-label="菜单">☰</button>
+    <nav class="nav-menu">
+      <a href="index.html">首页</a>
+      <a href="characters.html">角色介绍</a>
+      <a href="spongebob.html">海绵宝宝</a>
+      <a href="gallery.html">图片库</a>
+      <a href="movies.html">电影系列</a>
+    </nav>
+    <form class="search-box" onsubmit="return false">
+      <input type="text" placeholder="搜索..." aria-label="搜索">
+      <button data-toast="搜索功能演示">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main style="position:relative;z-index:1">
+<div class="container">
+  <div class="section-title reveal"><h2>电影系列</h2><span class="en">Movie Collection</span></div>
+
+  <div class="movie-grid">
+    <div class="movie-card reveal">
+      <div class="poster"><img src="assets/movie1.jpg" alt="海绵宝宝：拯救比奇堡"></div>
+      <div class="body">
+        <h3>海绵宝宝：拯救比奇堡</h3>
+        <div class="meta"><span class="year">2024</span><span class="status">即将上映</span></div>
+        <p>影片具体情节可能与往常类似，围绕比奇堡的危机展开，海绵宝宝和他的朋友们一起解决问题，守护家园。</p>
+        <button class="btn" data-toast="已加入想看清单 🎬">我想看</button>
+      </div>
+    </div>
+    <div class="movie-card reveal d1">
+      <div class="poster"><img src="assets/movie2.jpg" alt="海绵宝宝：比基尼海滩的英雄"></div>
+      <div class="body">
+        <h3>海绵宝宝：比基尼海滩的英雄</h3>
+        <div class="meta"><span class="year">待定</span><span class="status">即将上映</span></div>
+        <p>从名字推测，可能讲述海绵宝宝和他的朋友们在比基尼海滩成为英雄，经历一系列冒险，解决各种麻烦的故事。</p>
+        <button class="btn" data-toast="已加入想看清单 🎬">我想看</button>
+      </div>
+    </div>
+    <div class="movie-card reveal d2">
+      <div class="poster"><img src="assets/movie3.jpg" alt="海绵宝宝：皮老板大电影"></div>
+      <div class="body">
+        <h3>海绵宝宝：皮老板大电影</h3>
+        <div class="meta"><span class="year">2025</span><span class="status">即将上映</span></div>
+        <p>由大卫·尼姆执导，讲述了皮老板想要统治世界的计划失败后，继续和海绵宝宝在比奇堡展开一波又一波的争斗。</p>
+        <button class="btn" data-toast="已加入想看清单 🎬">我想看</button>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><h4>关于我们</h4><p>一个充满欢乐的海绵宝宝主题粉丝网站，分享动画带来的快乐与感动。</p></div>
+    <div><h4>联系我们</h4><p>邮箱：hello@spongebob-fun.com</p><a href="#">意见反馈</a><a href="#">商务合作</a></div>
+    <div><h4>快速导航</h4><a href="index.html">首页</a><a href="characters.html">角色介绍</a><a href="movies.html">电影系列</a></div>
+    <div><h4>关注我们</h4><p>关注我们获取更多欢乐资讯</p><div class="footer-social"><span>📘</span><span>🐦</span><span>📷</span><span>▶️</span></div></div>
+  </div>
+  <div class="footer-bottom">© 2026 海绵宝宝欢乐世界 · 期末网页设计作业 · 用爱与 HTML/CSS/JS 制作</div>
+</footer>
+<button id="toTop" aria-label="返回顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

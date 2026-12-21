@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图片库 - 海绵宝宝欢乐世界</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bubbles"></div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo-wave" style="font-size:30px">🌊</span><span class="name">海绵宝宝</span></a>
+    <button class="hamburger" aria-label="菜单">☰</button>
+    <nav class="nav-menu">
+      <a href="index.html">首页</a>
+      <a href="characters.html">角色介绍</a>
+      <a href="spongebob.html">海绵宝宝</a>
+      <a href="gallery.html">图片库</a>
+      <a href="movies.html">电影系列</a>
+    </nav>
+    <form class="search-box" onsubmit="return false">
+      <input type="text" placeholder="搜索..." aria-label="搜索">
+      <button data-toast="搜索功能演示">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main style="position:relative;z-index:1">
+<div class="container">
+  <div class="section-title reveal"><h2>图片库</h2><span class="en">Photo Gallery</span></div>
+  <p style="text-align:center;color:var(--muted);margin-top:-20px;margin-bottom:30px">点击任意图片可放大查看 🔍</p>
+
+  <div class="gallery-grid">
+    <div class="gallery-item reveal"><img src="assets/hd_bikini_city.jpg" alt="比奇堡全景"><div class="cap">🌊 比奇堡全景</div></div>
+    <div class="gallery-item reveal d1"><img src="assets/hd_sponge_meal.jpg" alt="美味蟹堡"><div class="cap">🍔 美味蟹堡时光</div></div>
+    <div class="gallery-item reveal d2"><img src="assets/hd_group_beach.jpg" alt="海滩全家福"><div class="cap">🏖️ 海滩全家福</div></div>
+    <div class="gallery-item reveal"><img src="assets/hd_krabs_office.jpg" alt="蟹老板的金库"><div class="cap">💰 蟹老板的金库</div></div>
+    <div class="gallery-item reveal d1 portrait"><img src="assets/hd_sandy.jpg" alt="宇航员珊迪"><div class="cap">🐿️ 宇航员珊迪</div></div>
+    <div class="gallery-item reveal d2"><img src="assets/sponge.jpg" alt="海绵宝宝"><div class="cap">💛 海绵宝宝</div></div>
+    <div class="gallery-item reveal"><img src="assets/patrick.jpg" alt="派大星"><div class="cap">💗 派大星</div></div>
+    <div class="gallery-item reveal d1"><img src="assets/squid.jpg" alt="章鱼哥"><div class="cap">💚 章鱼哥</div></div>
+    <div class="gallery-item reveal d2"><img src="assets/movie1.jpg" alt="电影海报1"><div class="cap">🎬 拯救比奇堡</div></div>
+    <div class="gallery-item reveal"><img src="assets/movie2.jpg" alt="电影海报2"><div class="cap">🎬 比基尼海滩的英雄</div></div>
+    <div class="gallery-item reveal d1"><img src="assets/movie3.jpg" alt="电影海报3"><div class="cap">🎬 皮老板大电影</div></div>
+  </div>
+</div>
+</main>
+
+<!-- 灯箱 -->
+<div class="lightbox" id="lightbox">
+  <button class="close" aria-label="关闭">×</button>
+  <img src="" alt="放大图">
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><h4>关于我们</h4><p>一个充满欢乐的海绵宝宝主题粉丝网站，分享动画带来的快乐与感动。</p></div>
+    <div><h4>联系我们</h4><p>邮箱：hello@spongebob-fun.com</p><a href="#">意见反馈</a><a href="#">商务合作</a></div>
+    <div><h4>快速导航</h4><a href="index.html">首页</a><a href="characters.html">角色介绍</a><a href="movies.html">电影系列</a></div>
+    <div><h4>关注我们</h4><p>关注我们获取更多欢乐资讯</p><div class="footer-social"><span>📘</span><span>🐦</span><span>📷</span><span>▶️</span></div></div>
+  </div>
+  <div class="footer-bottom">© 2026 海绵宝宝欢乐世界 · 期末网页设计作业 · 用爱与 HTML/CSS/JS 制作</div>
+</footer>
+<button id="toTop" aria-label="返回顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
